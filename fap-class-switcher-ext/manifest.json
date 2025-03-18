@@ -1,0 +1,59 @@
+{
+  "manifest_version": 3,
+  "name": "FAP Quick Class Switcher Grid",
+  "version": "2.1.0",
+  "description": "Xem lịch tuần, so sánh các lớp còn chỗ và gửi đơn chuyển lớp trên FAP FPT trong một màn hình.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "permissions": [
+    "storage",
+    "notifications"
+  ],
+  "host_permissions": [
+    "https://fap.fpt.edu.vn/*"
+  ],
+  "action": {
+    "default_title": "Mở bảng đổi lớp FAP",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://fap.fpt.edu.vn/*"
+      ],
+      "js": [
+        "schedule_parser.js",
+        "combo_planner.js",
+        "panel_styles.js",
+        "fap_api.js",
+        "store.js",
+        "class_rules.js",
+        "scanner.js",
+        "panel.js",
+        "page_addons.js",
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://fap.fpt.edu.vn/*"
+      ],
+      "js": [
+        "fap_page_bridge.js"
+      ],
+      "run_at": "document_idle",
+      "world": "MAIN"
+    }
+  ]
+}
