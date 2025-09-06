@@ -1,3 +1,4 @@
+// Copyright (c) Thanh Duy-Steve Author (@thanhduykx) - original contributions. https://github.com/thanhduykx
 // Entry point, loaded last (see manifest.json). The modules before it only define
 // functions; everything that has an effect on the page starts here, once.
 (function (App) {

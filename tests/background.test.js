@@ -1,3 +1,4 @@
+// Copyright (c) Thanh Duy-Steve Author (@thanhduykx) - original contributions. https://github.com/thanhduykx
 // Run from the repository root: node --test tests/*.test.js
 // Runs background.js against a fake chrome API to check the notification flow.
 "use strict";
