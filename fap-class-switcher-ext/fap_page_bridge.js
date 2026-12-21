@@ -1,3 +1,4 @@
+// Copyright (c) Thanh Duy-Steve Author (@thanhduykx) - original contributions. https://github.com/thanhduykx
 // Runs in the page's own JavaScript world (manifest: "world": "MAIN"), unlike the other
 // scripts. FAP builds its form pickers with jQuery/select2, which report a choice with
 // jQuery's trigger("change"): only jQuery handlers see that, the extension does not.

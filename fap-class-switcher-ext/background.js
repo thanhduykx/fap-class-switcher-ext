@@ -1,3 +1,4 @@
+// Copyright (c) Thanh Duy-Steve Author (@thanhduykx) - original contributions. https://github.com/thanhduykx
 const FAP_TRANSFER_URL =
   "https://fap.fpt.edu.vn/Application/Create?applicationTypeId=896f9f01-814a-8d72-b71b-d709297ddbdd#fap-switcher";
 
